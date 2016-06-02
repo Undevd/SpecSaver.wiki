@@ -43,20 +43,41 @@ sudo apt-get upgrade
 
 # Node JS
 
+## Set proxy
+
+_If you aren't using a proxy, skip this step._
+
+```bash
+leaf ~/.curlrc
+nano ~/.curlrc
+```
+
+Update the proxy placeholders below, then replace the contents of the file with it.
+
+```bash
+proxy = PROTOCOL://URL:PORT
+```
+
+## Set version
+
+```bash
+curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+```
+
 ## Install
 
 ```bash
-sudo apt-get install nodejs-legacy
+sudo apt-get install nodejs
+```
+
+## Set 'node' alias for 'nodejs'
+
+```bash
+sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
 
 # NPM
-
-## Install
-
-```bash
-sudo apt-get install npm
-```
 
 ## Set proxy
 
