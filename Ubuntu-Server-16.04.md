@@ -20,9 +20,7 @@ export ftp_proxy="PROTOCOL://URL:PORT"
 _If you aren't using a proxy, skip this step._
 
 ```bash
-cd /etc/apt/
-sudo touch apt.conf
-sudo nano apt.conf
+nano /etc/apt/apt.conf
 ```
 
 Update the proxy placeholders below, then replace the contents of the file with it.
@@ -48,7 +46,6 @@ sudo apt-get upgrade
 _If you aren't using a proxy, skip this step._
 
 ```bash
-leaf ~/.curlrc
 nano ~/.curlrc
 ```
 
@@ -108,7 +105,7 @@ If you aren't using a proxy, remove ```http-proxy="PROTOCOL://URL:PORT"``` from 
 
 ```bash
 sudo apt-key adv --keyserver-options http-proxy="PROTOCOL://URL:PORT" --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927
-echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.2.list
+echo "deb http://repo.mongodb.org/apt/ubuntu "$(lsb_release -sc)"/mongodb-org/3.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.2.list
 sudo apt-get install -y mongodb-org
 ```
 
