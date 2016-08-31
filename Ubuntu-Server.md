@@ -1,3 +1,5 @@
+These instructions have been tested against Ubuntu Server versions 14.04 LTS and 16.04 LTS.
+
 # System
 
 ## Set proxy
