@@ -111,6 +111,19 @@ echo "deb http://repo.mongodb.org/apt/ubuntu "$(lsb_release -sc)"/mongodb-org/3.
 sudo apt-get install -y mongodb-org
 ```
 
+## Create data directory
+
+```bash
+sudo mkdir -p /data/db/
+sudo chown `id -u` /data/db
+```
+
+## Start the service
+
+```bash
+sudo service mongod start
+```
+
 
 # Nginx
 
