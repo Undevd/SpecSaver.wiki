@@ -121,7 +121,8 @@ sudo chown `id -u` /data/db
 ## Start the service
 
 ```bash
-sudo service mongod start
+sudo systemctl start mongod
+sudo systemctl enable mongod
 ```
 
 
